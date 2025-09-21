@@ -37,9 +37,6 @@ struct GoodOrder {
 void show_struct_padding() {
     print_separator("Struct Padding Demo");
 
-    struct BadOrder bad;
-    struct GoodOrder good;
-
     printf("\nBadOrder struct (inefficient field ordering):\n");
     printf("  Total size: %zu bytes\n", sizeof(struct BadOrder));
     printf("  Field offsets:\n");
@@ -64,7 +61,7 @@ void show_struct_padding() {
 void visualize_memory_layout() {
     print_separator("Visual Memory Layout");
 
-    struct BadOrder bad = {.a = 'A', .b = 123.456, .c = 'C', .d = 42, .e = 'E'};
+    struct BadOrder _bad = {.a = 'A', .b = 123.456, .c = 'C', .d = 42, .e = 'E'};
 
     printf("\nBadOrder memory layout (32 bytes total):\n");
     printf("Offset:  0    1    2    3    4    5    6    7    8    9   10   11   12   13   14   15\n");

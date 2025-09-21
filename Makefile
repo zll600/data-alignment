@@ -1,5 +1,5 @@
-CC = gcc
-CFLAGS = -Wall -Wextra -O2 -std=c11
+CC = clang
+CFLAGS = -Wall -Wextra -O2 -std=c23
 TARGETS = alignment_basics alignment_performance alignment_packing
 
 all: $(TARGETS)
